@@ -34,7 +34,7 @@ dependencies = [
 claude = []
 codex = []
 opencode = []
-microsandbox = ["microsandbox>=0.7.3,<0.8"]
+microsandbox = ["microsandbox>=0.7.3,<0.9"]
 testing = []
 e2b = ["e2b>=2.64,<3"]
 
@@ -44,12 +44,12 @@ dev = [
     "pytest>=9.2",
     "pytest-repeat>=0.9,<1",
     "ruff>=0.16",
-    "microsandbox>=0.7.3,<0.8",
+    "microsandbox>=0.7.3,<0.9",
     "ty>=0.0.79,<0.1",
     "playwright>=1.63",
     "e2b>=2.64,<3",
     "fonttools>=4.60,<5",
-    "pillow>=12,<13",
+    "pillow>=12,<14",
 ]
 
 [project.urls]
